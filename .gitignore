@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.DS_Store
+venv/
+__pycache__/
+*.pyc
+*.h5
+*.onnx
+*.keras
+*.pickle
+data/
+models/
+node_modules/
+dist/
+build/
